@@ -1,1 +1,2 @@
-MacPatch Documentation(http://macpatch.llnl.gov/docs/quick-start-guide-for-os-x/)
+## MacPatch Documentation
+- Docs (http://macpatch.llnl.gov/docs/)
