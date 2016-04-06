@@ -1,1 +1,1 @@
-[macpatch.github.io](https://macpatch.github.io/documentation/vagrant.html)
+MacPatch Documentation(http://macpatch.llnl.gov/docs/quick-start-guide-for-os-x/)
