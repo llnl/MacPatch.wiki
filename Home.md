@@ -1,2 +1,2 @@
 ## MacPatch Documentation
-- Docs (http://macpatch.llnl.gov/docs/)
+- Docs (https://macpatch-docs.llnl.gov)
